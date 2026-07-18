@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- viewport-fit=cover enables iPhone notch / home-indicator safe areas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Meridian Health Clinic — a team of experienced physicians offering primary care, cardiology, pediatrics, and diabetes care. Book your appointment today." />
+  <meta name="keywords" content="doctor clinic, primary care, health screening, appointment booking, family medicine" />
+  <meta name="author" content="Meridian Health Clinic" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2a6f9e" />
+  <meta name="color-scheme" content="light" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Meridian Health" />
+  <!-- Helps older Edge / IE document modes if opened there -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta property="og:title" content="Meridian Health Clinic | Premium Medical Care" />
+  <meta property="og:description" content="Thoughtful, expert care in a calm modern clinic. Book an appointment online." />
+  <meta property="og:type" content="website" />
+  <title>Meridian Health Clinic | Premium Medical Care</title>
+
+  <!-- Preconnect for faster font & image loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+
+  <!-- Typography: Fraunces (brand) + Outfit (UI) -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ========== Loading Screen ========== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <div class="loader__mark" aria-hidden="true"></div>
+      <p class="loader__text">Meridian Health</p>
+    </div>
+  </div>
+
+  <!-- ========== Sticky Navigation ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="nav__brand">
+        <span class="nav__mark" aria-hidden="true"></span>
+        <span class="nav__name">Meridian Health</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">Doctors</a></li>
+        <li><a href="#services" class="nav__link">Services</a></li>
+        <li><a href="#why-us" class="nav__link">Why Us</a></li>
+        <li><a href="#appointment" class="nav__link">Appointment</a></li>
+        <li><a href="#gallery" class="nav__link">Gallery</a></li>
+        <li><a href="#faq" class="nav__link">FAQ</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#appointment" class="nav__cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== 1. Hero ========== -->
+    <section class="hero" id="home">
+      <div class="hero__media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1600&q=75"
+          srcset="
+            https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=70 800w,
+            https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=75 1200w,
+            https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1600&q=75 1600w,
+            https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=2400&q=70 2400w
+          "
+          sizes="100vw"
+          alt=""
+          width="1600"
+          height="900"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__content">
+        <h1 class="hero__brand">Meridian Health Clinic</h1>
+        <p class="hero__title">Care that feels personal, precise, and calm.</p>
+        <p class="hero__tagline">Primary care and specialist guidance in a modern clinic built around your wellbeing.</p>
+        <div class="hero__actions">
+          <a href="#appointment" class="btn btn--primary">Book Appointment</a>
+          <a href="tel:+15551234567" class="btn btn--ghost">Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. Our Doctors ========== -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Our Doctors</p>
+          <h2>Meet the Meridian care team</h2>
+          <p class="section-head__text">Experienced physicians across primary care and specialties — working together for your health.</p>
+        </header>
+
+        <div class="doctors-grid">
+          <!-- Doctor 1 -->
+          <article class="doctor reveal" id="doctor-vasquez">
+            <div class="doctor__photo">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=75"
+                srcset="
+                  https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=400&q=70 400w,
+                  https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=75 800w
+                "
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                alt="Dr. Elena Vasquez"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="doctor__body">
+              <p class="doctor__role">Medical Director · Internal Medicine</p>
+              <h3>Dr. Elena Vasquez, MD</h3>
+              <p class="doctor__bio">Leads Meridian with a calm, evidence-based approach focused on preventive care and long-term patient relationships.</p>
+              <div class="doctor__meta">
+                <div>
+                  <h4>Qualifications</h4>
+                  <ul>
+                    <li>MD, Johns Hopkins School of Medicine</li>
+                    <li>Residency, Massachusetts General Hospital</li>
+                    <li>Board Certified — Internal Medicine</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Experience</h4>
+                  <ul>
+                    <li>14+ years in clinical practice</li>
+                    <li>Former attending, city teaching hospital</li>
+                    <li>Chronic disease &amp; wellness focus</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Certifications</h4>
+                  <ul>
+                    <li>American Board of Internal Medicine</li>
+                    <li>Advanced Cardiac Life Support (ACLS)</li>
+                    <li>Diabetes Education &amp; Management</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doctor 2 -->
+          <article class="doctor reveal" id="doctor-chen">
+            <div class="doctor__photo">
+              <img
+                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=75"
+                srcset="
+                  https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&q=70 400w,
+                  https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=75 800w
+                "
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                alt="Dr. Marcus Chen"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="doctor__body">
+              <p class="doctor__role">Cardiologist · Heart Care</p>
+              <h3>Dr. Marcus Chen, MD</h3>
+              <p class="doctor__bio">Specializes in blood pressure management, ECG screening, and cardiac risk assessment with clear, practical guidance.</p>
+              <div class="doctor__meta">
+                <div>
+                  <h4>Qualifications</h4>
+                  <ul>
+                    <li>MD, Stanford University School of Medicine</li>
+                    <li>Cardiology Fellowship, Cleveland Clinic</li>
+                    <li>Board Certified — Cardiovascular Disease</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Experience</h4>
+                  <ul>
+                    <li>12+ years in cardiology</li>
+                    <li>Published research in preventive heart care</li>
+                    <li>Expertise in hypertension &amp; lipid therapy</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Certifications</h4>
+                  <ul>
+                    <li>American Board of Internal Medicine</li>
+                    <li>Board Certified — Cardiology</li>
+                    <li>Advanced Cardiac Life Support (ACLS)</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doctor 3 -->
+          <article class="doctor reveal" id="doctor-rahman">
+            <div class="doctor__photo">
+              <img
+                src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=75"
+                srcset="
+                  https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=400&q=70 400w,
+                  https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=75 800w
+                "
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                alt="Dr. Aisha Rahman"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="doctor__body">
+              <p class="doctor__role">Pediatrician · Child Care</p>
+              <h3>Dr. Aisha Rahman, MD</h3>
+              <p class="doctor__bio">Provides gentle pediatric care — growth tracking, vaccinations, and developmental guidance for infants through teens.</p>
+              <div class="doctor__meta">
+                <div>
+                  <h4>Qualifications</h4>
+                  <ul>
+                    <li>MD, University of Michigan Medical School</li>
+                    <li>Pediatrics Residency, Children’s Hospital of Philadelphia</li>
+                    <li>Board Certified — Pediatrics</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Experience</h4>
+                  <ul>
+                    <li>10+ years in pediatric practice</li>
+                    <li>School &amp; adolescent health programs</li>
+                    <li>Focus on family-centered visits</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Certifications</h4>
+                  <ul>
+                    <li>American Board of Pediatrics</li>
+                    <li>Pediatric Advanced Life Support (PALS)</li>
+                    <li>Childhood Immunization Specialist</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doctor 4 -->
+          <article class="doctor reveal" id="doctor-whitfield">
+            <div class="doctor__photo">
+              <img
+                src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=75"
+                srcset="
+                  https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&q=70 400w,
+                  https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=75 800w
+                "
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                alt="Dr. James Whitfield"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="doctor__body">
+              <p class="doctor__role">Family Physician · Diabetes &amp; Wellness</p>
+              <h3>Dr. James Whitfield, DO</h3>
+              <p class="doctor__bio">Supports whole-family care with a specialty interest in diabetes management, nutrition counseling, and lifestyle medicine.</p>
+              <div class="doctor__meta">
+                <div>
+                  <h4>Qualifications</h4>
+                  <ul>
+                    <li>DO, Midwestern University</li>
+                    <li>Family Medicine Residency, Mayo Clinic</li>
+                    <li>Board Certified — Family Medicine</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Experience</h4>
+                  <ul>
+                    <li>11+ years in family practice</li>
+                    <li>Diabetes &amp; metabolic clinic lead</li>
+                    <li>Urgent &amp; same-day care coverage</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4>Certifications</h4>
+                  <ul>
+                    <li>American Board of Family Medicine</li>
+                    <li>Certified Diabetes Care Specialist</li>
+                    <li>Basic &amp; Advanced Life Support</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. Medical Services ========== -->
+    <section class="section section--soft" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Medical Services</p>
+          <h2>Comprehensive care for every need</h2>
+          <p class="section-head__text">From routine checkups to urgent guidance — coordinated under one roof.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>
+            </div>
+            <h3>General Checkup</h3>
+            <p>Thorough annual exams, vitals review, and personalized health plans.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3"/><path d="M5 20a7 7 0 0114 0"/><path d="M16 4l1.5 2.5L20 7"/></svg>
+            </div>
+            <h3>Child Care</h3>
+            <p>Gentle pediatric visits, growth tracking, and vaccination guidance.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M19.5 13.5c0 4.5-7.5 8-7.5 8s-7.5-3.5-7.5-8a4.5 4.5 0 019 0z"/><path d="M12 10v4M10 12h4"/></svg>
+            </div>
+            <h3>Heart Care</h3>
+            <p>Blood pressure management, ECG screening, and cardiac risk review.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M8 8h8M7 12h10M9 16h6"/></svg>
+            </div>
+            <h3>Diabetes Care</h3>
+            <p>Monitoring, nutrition counseling, and long-term glucose control.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Emergency Consultation</h3>
+            <p>Same-day priority slots for urgent symptoms and rapid triage.</p>
+          </article>
+
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/><path d="M11 8v6M8 11h6"/></svg>
+            </div>
+            <h3>Health Screening</h3>
+            <p>Lab panels, imaging referrals, and preventive screening packages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. Why Choose Us ========== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>What sets Meridian apart</h2>
+          <p class="section-head__text">A quieter clinic experience — modern tools, clear communication, and care that stays with you.</p>
+        </header>
+
+        <div class="why-grid">
+          <article class="why reveal">
+            <span class="why__num" aria-hidden="true">01</span>
+            <h3>Experienced Doctors</h3>
+            <p>Board-certified clinicians with deep primary-care and specialty insight.</p>
+          </article>
+          <article class="why reveal">
+            <span class="why__num" aria-hidden="true">02</span>
+            <h3>Modern Equipment</h3>
+            <p>Up-to-date diagnostics and monitoring for accurate, faster decisions.</p>
+          </article>
+          <article class="why reveal">
+            <span class="why__num" aria-hidden="true">03</span>
+            <h3>Affordable Care</h3>
+            <p>Transparent pricing and insurance-friendly options without surprise fees.</p>
+          </article>
+          <article class="why reveal">
+            <span class="why__num" aria-hidden="true">04</span>
+            <h3>24/7 Support</h3>
+            <p>After-hours nurse line and urgent guidance when you need it most.</p>
+          </article>
+          <article class="why why--wide reveal">
+            <span class="why__num" aria-hidden="true">05</span>
+            <h3>Patient-Centered Treatment</h3>
+            <p>Plans shaped around your goals, lifestyle, and comfort — never one-size-fits-all.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. Appointment Booking ========== -->
+    <section class="section section--soft" id="appointment">
+      <div class="container appointment">
+        <header class="section-head reveal">
+          <p class="eyebrow">Book a Visit</p>
+          <h2>Request an appointment</h2>
+          <p class="section-head__text">Share a few details and our team will confirm your preferred time within one business day.</p>
+        </header>
+
+        <form class="appt-form reveal" id="appointment-form" novalidate>
+          <div class="appt-form__row">
+            <label class="field">
+              <span>Full Name</span>
+              <input type="text" name="name" autocomplete="name" required placeholder="Jane Doe" />
+            </label>
+            <label class="field">
+              <span>Phone Number</span>
+              <input type="tel" name="phone" autocomplete="tel" required placeholder="+1 (555) 000-0000" />
+            </label>
+          </div>
+          <div class="appt-form__row">
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required placeholder="you@email.com" />
+            </label>
+            <label class="field">
+              <span>Preferred Doctor</span>
+              <select name="doctor" required>
+                <option value="" disabled selected>Select a doctor</option>
+                <option value="Dr. Elena Vasquez">Dr. Elena Vasquez — Internal Medicine</option>
+                <option value="Dr. Marcus Chen">Dr. Marcus Chen — Cardiology</option>
+                <option value="Dr. Aisha Rahman">Dr. Aisha Rahman — Pediatrics</option>
+                <option value="Dr. James Whitfield">Dr. James Whitfield — Family Medicine</option>
+                <option value="Any available">Any available doctor</option>
+              </select>
+            </label>
+          </div>
+          <div class="appt-form__row">
+            <label class="field">
+              <span>Preferred Date</span>
+              <input type="date" name="date" required />
+            </label>
+            <label class="field">
+              <span>Preferred Time</span>
+              <select name="time" required>
+                <option value="" disabled selected>Select a time</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="13:00">01:00 PM</option>
+                <option value="14:00">02:00 PM</option>
+                <option value="15:00">03:00 PM</option>
+                <option value="16:00">04:00 PM</option>
+              </select>
+            </label>
+          </div>
+          <div class="appt-form__row appt-form__row--full">
+            <label class="field">
+              <span>Message</span>
+              <textarea name="message" rows="3" placeholder="Briefly describe your concern (optional)"></textarea>
+            </label>
+          </div>
+          <div class="appt-form__footer">
+            <button type="submit" class="btn btn--primary">Submit Request</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ========== 6. Patient Testimonials ========== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Patient Stories</p>
+          <h2>Trusted by families in our community</h2>
+          <p class="section-head__text">Real experiences from people who chose Meridian for ongoing care.</p>
+        </header>
+
+        <div class="slider reveal" data-slider>
+          <div class="slider__track" data-slider-track>
+            <!-- Slide 1 -->
+            <blockquote class="testimonial is-active" data-slide>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Dr. Vasquez takes time to explain every option. I finally feel heard at a clinic.”</p>
+              <footer>
+                <cite>Sarah Mitchell</cite>
+                <span>Annual checkup patient</span>
+              </footer>
+            </blockquote>
+            <!-- Slide 2 -->
+            <blockquote class="testimonial" data-slide>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“The diabetes program helped me stabilize my numbers within months. Clear plans, kind staff.”</p>
+              <footer>
+                <cite>James Okonkwo</cite>
+                <span>Diabetes care</span>
+              </footer>
+            </blockquote>
+            <!-- Slide 3 -->
+            <blockquote class="testimonial" data-slide>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Our kids actually look forward to visits. Dr. Rahman’s pediatric approach is gentle and thorough.”</p>
+              <footer>
+                <cite>Priya &amp; Arjun Mehta</cite>
+                <span>Child care with Dr. Aisha Rahman</span>
+              </footer>
+            </blockquote>
+            <!-- Slide 4 -->
+            <blockquote class="testimonial" data-slide>
+              <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+              <p>“Same-day emergency slot when I had chest discomfort — calm, professional, and fast.”</p>
+              <footer>
+                <cite>Marcus Lee</cite>
+                <span>Emergency consultation</span>
+              </footer>
+            </blockquote>
+            <!-- Slide 5 -->
+            <blockquote class="testimonial" data-slide>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Dr. Chen explained my heart risks in plain language. I left with a clear plan, not fear.”</p>
+              <footer>
+                <cite>Robert Chen</cite>
+                <span>Heart care with Dr. Marcus Chen</span>
+              </footer>
+            </blockquote>
+            <!-- Slide 6 -->
+            <blockquote class="testimonial" data-slide>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Dr. Whitfield’s diabetes visits are thorough and encouraging. Numbers finally make sense.”</p>
+              <footer>
+                <cite>Helen Vargas</cite>
+                <span>Diabetes care with Dr. Whitfield</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="slider__controls">
+            <button type="button" class="slider__btn" data-slider-prev aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="slider__dots" data-slider-dots aria-label="Testimonial pagination"></div>
+            <button type="button" class="slider__btn" data-slider-next aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. Clinic Gallery ========== -->
+    <section class="section section--soft" id="gallery">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Clinic Gallery</p>
+          <h2>Spaces designed for calm care</h2>
+          <p class="section-head__text">A look inside our rooms, equipment, and the people who welcome you.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Bright clinic waiting area"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Reception lounge</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Modern examination room"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Exam suite</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Diagnostic medical equipment"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Diagnostics</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Clinical monitoring equipment"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Monitoring bay</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Clinic staff reviewing records"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Care team</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <img
+              src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=75"
+              srcset="
+                https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=400&q=70 400w,
+                https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=800&q=75 800w,
+                https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=70 1200w
+              "
+              sizes="(max-width: 640px) 100vw, (max-width: 960px) 50vw, 33vw"
+              alt="Medical professionals collaborating"
+              loading="lazy"
+              decoding="async"
+              width="800"
+              height="600"
+            />
+            <figcaption>Clinical staff</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. FAQ ========== -->
+    <section class="section" id="faq">
+      <div class="container faq">
+        <header class="section-head reveal">
+          <p class="eyebrow">FAQ</p>
+          <h2>Answers before you visit</h2>
+          <p class="section-head__text">Common questions from new and returning patients.</p>
+        </header>
+
+        <div class="accordion reveal" data-accordion>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Do I need a referral to book an appointment?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>No referral is required for primary care visits. Specialty referrals can be arranged after your consultation if needed.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Which insurance plans do you accept?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>We work with most major carriers and offer transparent self-pay rates. Call the front desk and we’ll verify your coverage before your visit.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How early should I arrive?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Please arrive 10–15 minutes early for check-in, especially on your first visit so we can complete your health history securely.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Can I get same-day or emergency care?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Yes. Limited same-day slots are reserved for urgent concerns. For life-threatening emergencies, call emergency services immediately.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Is telehealth available?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Follow-up visits and select consultations can be done via secure video. Mention telehealth when you request an appointment.</p>
+            </div>
+          </div>
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              What should I bring to my first visit?
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" hidden>
+              <p>Bring a photo ID, insurance card, a list of current medications, and any recent lab or imaging results you have on hand.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 9. Contact ========== -->
+    <section class="section section--soft" id="contact">
+      <div class="container contact">
+        <header class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Visit or reach the clinic</h2>
+          <p class="section-head__text">We’re here weekdays and select evenings — find us downtown or get in touch anytime.</p>
+        </header>
+
+        <div class="contact__layout reveal">
+          <ul class="contact__details">
+            <li>
+              <h3>Address</h3>
+              <p>428 Harbor Lane, Suite 200<br />Brookhaven, NY 11719</p>
+            </li>
+            <li>
+              <h3>Phone</h3>
+              <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+            </li>
+            <li>
+              <h3>Email</h3>
+              <p><a href="mailto:care@meridianhealth.clinic">care@meridianhealth.clinic</a></p>
+            </li>
+            <li>
+              <h3>Working Hours</h3>
+              <p>Mon–Fri: 8:00 AM – 6:00 PM<br />Sat: 9:00 AM – 1:00 PM<br />Sun: Closed</p>
+            </li>
+          </ul>
+
+          <!-- Google Maps placeholder -->
+          <div class="map-placeholder" role="img" aria-label="Map placeholder for Meridian Health Clinic location">
+            <div class="map-placeholder__grid" aria-hidden="true"></div>
+            <div class="map-placeholder__pin" aria-hidden="true"></div>
+            <p>Google Maps — Clinic Location</p>
+            <span>428 Harbor Lane, Brookhaven</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 10. Footer ========== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="nav__brand">
+          <span class="nav__mark" aria-hidden="true"></span>
+          <span class="nav__name">Meridian Health</span>
+        </a>
+        <p>Premium primary care with a calm, modern approach to lifelong health.</p>
+        <div class="social" aria-label="Social media">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.5 9.5H3.7V20h2.8V9.5zM5.1 4a1.7 1.7 0 100 3.4 1.7 1.7 0 000-3.4zM20.3 20h-2.8v-5.4c0-1.3-.5-2.1-1.6-2.1-.9 0-1.4.6-1.6 1.2-.1.2-.1.5-.1.8V20h-2.8s.04-8.6 0-9.5h2.8v1.3c.4-.6 1.1-1.5 2.7-1.5 2 0 3.4 1.3 3.4 4.1V20z"/></svg>
+          </a>
+          <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 3h3l-6.6 7.5L22 21h-5.8l-4.5-5.9L6.5 21H3.4l7-8L2 3h6l4.1 5.4L17.5 3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#about">Doctors</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#appointment">Appointment</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__hours">
+        <h3>Clinic Hours</h3>
+        <p>Mon–Fri 8:00 AM – 6:00 PM</p>
+        <p>Saturday 9:00 AM – 1:00 PM</p>
+        <a href="tel:+15551234567" class="footer__phone">+1 (555) 123-4567</a>
+      </div>
+    </div>
+    <div class="footer__bar">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Meridian Health Clinic. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button type="button" class="to-top" id="to-top" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
